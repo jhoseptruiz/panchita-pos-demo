@@ -1,0 +1,17 @@
+# Lo que no entra a la imagen. Sin este archivo, el COPY . . del Dockerfile
+# metía backend/.env (con SII_RUT, SII_CLAVE y NODE_ENV=development) en cada
+# imagen que sube scripts/publish.sh. Las variables de producción las pasa
+# docker-compose.yml.
+#
+# scripts/ y deploy/ SÍ entran: instalar.sh corre los scripts dentro de la
+# imagen nueva, y deploy/ trae las decisiones portables (fusiones, cruce EAN).
+node_modules
+.env
+.env.*
+!.env.example
+npm-debug.log*
+coverage
+tests
+src/__tests__
+jest.config.js
+test-*.js

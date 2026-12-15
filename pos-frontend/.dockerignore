@@ -1,0 +1,8 @@
+# node_modules del host no entra: el COPY . . pisaba los módulos instalados en
+# la imagen (alpine) con los del PC. La URL de la API llega como ARG en el
+# Dockerfile, que le gana al .env.
+node_modules
+dist
+.env
+.env.*
+npm-debug.log*

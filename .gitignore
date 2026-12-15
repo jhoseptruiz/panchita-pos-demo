@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+build/
+dist/
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Docker
+docker-data/
+
+# IDEs
+.vscode/
+.idea/
+
+# Project specific
+backups_pos/
+logs/
+cloudflare/
+*.log
+.antigravityrules
+.antigravitycli/
+# Datos crudos de DTE descargados del SII (regenerables con scripts/dte)
+dte_xml/
+
+# Copias de respaldo del .env: traen el JWT_SECRET y no estaban cubiertas
+# por la regla de arriba, asi que un "git add -A" las subia.
+.env.bak*
+backend/.env.bak*
+
+# Fotos de las tandas de decidir-por-tandas.mjs
+backend/.tandas/

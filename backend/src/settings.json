@@ -1,0 +1,16 @@
+{
+  "margins": {
+    "Panadería": 40,
+    "Pastelería": 40,
+    "Abarrotes": 40,
+    "Bebidas": 40,
+    "Lácteos": 40,
+    "Confitería": 40,
+    "Cigarros": 40,
+    "Frutas y Verduras": 50,
+    "Medicamentos": 40,
+    "Insumos": 40,
+    "Otros": 40
+  },
+  "tax": 19
+}

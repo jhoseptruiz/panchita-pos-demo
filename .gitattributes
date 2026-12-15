@@ -1,0 +1,9 @@
+# Los scripts de bash van siempre en LF, aunque el repo se clone desde Windows
+# en la torre del local: con CRLF, bash se cae con $'\r'. Sólo se fijan los .sh
+# para no reescribir los archivos que ya están en CRLF.
+*.sh text eol=lf
+
+# Consultas (backend-consultas y pos-frontend2) va en LF: se pasó entero en un
+# solo commit para que los diffs de la v2 muestren sólo cambios reales.
+backend-consultas/** text=auto eol=lf
+pos-frontend2/** text=auto eol=lf
